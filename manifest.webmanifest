@@ -1,6 +1,6 @@
 {
-  "name": "Mis finanzas",
-  "short_name": "Finanzas",
+  "name": "El financiero",
+  "short_name": "Financiero",
   "description": "Finanzas personales: cuentas BCP, Yape y tarjeta iO",
   "lang": "es-PE",
   "start_url": "./",
